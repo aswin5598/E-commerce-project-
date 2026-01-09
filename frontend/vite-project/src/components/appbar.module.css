@@ -1,0 +1,199 @@
+/* ================= NAVBAR BASE ================= */
+
+.navbar {
+  background: var(--c1);
+  border-bottom: 1px solid var(--c2);
+  min-height: 64px;
+  z-index: 1050;
+  overflow: visible;
+}
+
+.navContainer {
+  padding: 0 32px;
+}
+
+/* ================= BRAND ================= */
+
+.brand {
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--c6) !important;
+  text-decoration: none;
+}
+
+/* ================= NAV LINKS ================= */
+
+.navlink {
+  position: relative;
+  color: var(--c6) !important;
+  font-size: 14.5px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 10px;
+  transition: color 0.25s ease, background 0.25s ease;
+}
+
+.navlink:hover {
+  background: var(--c3);
+  color: var(--c5) !important;
+}
+
+.active {
+  color: var(--c5) !important;
+}
+
+/* ================= ICON BUTTONS ================= */
+
+.iconBtn {
+  position: relative;
+  color: var(--c6);
+  font-size: 18px;
+  padding: 6px 10px;
+  border-radius: 10px;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.iconBtn:hover {
+  background: var(--c3);
+  color: var(--c5);
+}
+
+/* ================= BADGES ================= */
+
+.cartBadge,
+.cartBadgeDesktop,
+.badge {
+  background: var(--c5);
+  color: var(--c1);
+  font-size: 11px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ================= TOGGLER ================= */
+
+.togglerIcon {
+  border: none;
+  box-shadow: none;
+}
+
+/* ================= COLLAPSE (MOBILE SCROLL FIX) ================= */
+
+.collapse {
+  max-height: calc(100vh - 64px);
+  overflow-y: auto;
+  overflow-x: visible;
+}
+
+/* ================= NAV FLEX FIX ================= */
+
+.navbar :global(.navbar-nav) {
+  display: flex;
+  align-items: center;
+}
+
+/* ================= USER DROPDOWN ================= */
+
+.userDropdown {
+  margin-left: auto; /* ✅ PUSH DROPDOWN TO RIGHT */
+}
+
+/* Remove caret arrow */
+.userDropdown :global(.dropdown-toggle::after) {
+  display: none;
+}
+
+/* Dropdown trigger */
+.userTrigger {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  color: var(--c6);
+}
+
+/* ================= DROPDOWN MENU ================= */
+
+/* Prevent clipping */
+.navbar :global(.dropdown-menu) {
+  position: absolute;
+  z-index: 2000;
+  overflow: visible !important;
+  max-height: none !important;
+}
+
+/* Force right alignment */
+.userDropdown :global(.dropdown-menu) {
+  right: 0 !important;
+  left: auto !important;
+  min-width: 220px;
+  padding: 8px;
+  border-radius: 14px;
+  background: var(--c1);
+  border: 1px solid var(--c2);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* Dropdown items */
+.dropdownItem {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--c6) !important;
+  padding: 10px 14px;
+  border-radius: 10px;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.dropdownItem:hover {
+  background: var(--c3);
+  color: var(--c5) !important;
+}
+
+/* Logout */
+.logout {
+  color: #dc3545 !important;
+}
+
+.logout:hover {
+  background: rgba(220, 53, 69, 0.15);
+}
+
+/* Divider */
+.navbar :global(.dropdown-divider) {
+  margin: 6px 0;
+  border-color: var(--c2);
+}
+
+/* ================= THEME BUTTON ================= */
+
+.themeBtn {
+  display: flex;
+  justify-content: center;
+  padding: 8px;
+}
+
+/* ================= SEARCH ================= */
+
+.searchWrap {
+  width: 320px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 992px) {
+  .navContainer {
+    padding: 0 16px;
+  }
+
+  .searchWrap {
+    width: 100%;
+    margin: 10px 0;
+  }
+}

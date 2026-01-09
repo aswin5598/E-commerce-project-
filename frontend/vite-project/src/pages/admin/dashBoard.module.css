@@ -1,0 +1,175 @@
+/* =========================
+   LAYOUT
+========================= */
+
+.dashboardLayout {
+  display: flex;
+  min-height: 100vh;
+  background: #f4f6f8;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar {
+  width: 240px;
+  background: #3f51b5;
+  color: #ffffff;
+  padding: 24px 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 32px;
+  letter-spacing: 0.5px;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.menuItem {
+  color: #ffffffcc;
+  text-decoration: none;
+  padding: 10px 14px;
+  border-radius: 6px;
+  transition: background 0.2s ease;
+}
+
+.menuItem:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+}
+
+.active {
+  background: rgba(255, 255, 255, 0.3);
+  color: #fff;
+  font-weight: 600;
+}
+
+/* =========================
+   SIDEBAR FOOTER
+========================= */
+
+.sidebarFooter {
+  margin-top: auto;
+}
+
+.logoutBtn {
+  width: 100%;
+  background: transparent;
+  border: 1px solid #ffffff;
+  color: #ffffff;
+  padding: 9px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.logoutBtn:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+.main {
+  flex: 1;
+  padding: 30px;
+}
+
+.heading {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* =========================
+   STAT CARDS
+========================= */
+
+.statCard {
+  border-radius: 10px;
+  border: none;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+.statCard p {
+  margin-bottom: 6px;
+  color: #6c757d;
+  font-size: 14px;
+}
+
+.statCard h4 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #3f51b5;
+}
+
+/* =========================
+   CAROUSEL
+========================= */
+
+.carouselCard {
+  border-radius: 12px;
+  border: none;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.carouselItem {
+  height: 220px;
+  background: linear-gradient(135deg, #3f51b5, #5c6bc0);
+  color: #ffffff;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+}
+
+.carouselItem h4 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.carouselItem p {
+  font-size: 30px;
+  font-weight: 700;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+  .dashboardLayout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .menu {
+    flex-direction: row;
+    gap: 8px;
+  }
+
+  .main {
+    padding: 20px;
+  }
+}

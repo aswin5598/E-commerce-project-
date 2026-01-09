@@ -1,0 +1,90 @@
+/* FeaturedSection.module.css */
+
+.featuredWrapper {
+    background: linear-gradient(135deg, var(--c1) 0%, var(--c2) 100%);
+    padding: 80px 0;
+    font-family: 'Urbanist', sans-serif;
+    animation: fadeIn 0.8s ease-in-out;
+    position: relative;
+}
+
+.featuredWrapper::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.02);
+    pointer-events: none;
+}
+
+.featuredTitle {
+    text-align: center;
+    font-size: 36px;
+    font-weight: 800;
+    color: var(--c6);
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+    position: relative;
+    z-index: 1;
+}
+
+.featuredSubtext {
+    text-align: center;
+    color: var(--c4);
+    font-size: 16px;
+    margin-bottom: 30px;
+    position: relative;
+    z-index: 1;
+}
+
+.featuredLine {
+    width: 80px;
+    height: 4px;
+    margin: 0 auto 60px auto;
+    background: linear-gradient(90deg, var(--c5), var(--c6));
+    border-radius: 2px;
+    position: relative;
+    z-index: 1;
+}
+
+.productContainer {
+    position: relative;
+    z-index: 1;
+}
+
+.viewAllContainer {
+    text-align: center;
+    margin-top: 40px;
+    position: relative;
+    z-index: 1;
+}
+
+.viewAllBtn {
+    background: var(--c6) !important;
+    border: none !important;
+    color: var(--c1) !important;
+    padding: 12px 30px;
+    font-weight: 600;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+.viewAllBtn:hover {
+    background: var(--c5) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

@@ -1,0 +1,42 @@
+.searchForm {
+  width: 100%;
+}
+
+.searchWrapper {
+  display: flex;
+  height: 44px;
+  background: var(--c2);
+  border: 1px solid var(--c3);
+  border-radius: 25px;
+  overflow: hidden;
+}
+
+.searchInput {
+  flex: 1;
+  border: none;
+  padding: 0 14px;
+  background: transparent;
+  color: var(--c6);
+}
+
+.searchInput:focus {
+  outline: none;
+}
+
+.searchButton {
+  border: none;
+  padding: 0 14px;
+  background: var(--c6);
+  color: var(--c1);
+  cursor: pointer;
+}
+
+.searchButton:hover {
+  background: var(--c5);
+}
+
+@media (max-width: 768px) {
+  .searchWrapper {
+    height: 40px;
+  }
+}

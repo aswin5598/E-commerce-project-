@@ -1,0 +1,141 @@
+.profileContainer {
+  padding: 120px 16px 40px;
+}
+
+/* HEADER */
+.headerCard {
+  border: 1px solid var(--c3);
+  background: var(--c1);
+  margin-bottom: 30px;
+}
+
+.headerBody {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: var(--c6);
+  color: var(--c1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.username {
+  margin: 0;
+  color: var(--c6);
+}
+
+.email,
+.joinedDate {
+  color: var(--c4);
+  font-size: 14px;
+}
+
+/* SIDEBAR */
+.sideCard {
+  border: 1px solid var(--c3);
+}
+
+.navLink {
+  border-radius: 0 !important;
+  color: var(--c6) !important;
+  padding: 12px;
+  transition: background .25s ease;
+}
+
+.navLink:hover {
+  background: var(--c2);
+}
+
+.navLink:global(.active) {
+  background: var(--c6) !important;
+  color: var(--c1) !important;
+}
+
+/* CONTENT */
+.customCard {
+  border: 1px solid var(--c3);
+  background: var(--c1);
+}
+
+/* FORMS */
+.sectionTitle {
+  border-bottom: 1px solid var(--c3);
+  padding-bottom: 8px;
+  margin-bottom: 20px;
+  color: var(--c6);
+}
+
+.formLabel {
+  color: var(--c5);
+}
+
+.formControl {
+  background: transparent;
+  border: 1px solid var(--c3);
+  color: var(--c6);
+  border-radius: 0;
+}
+
+.formControl:focus {
+  border-color: var(--c5);
+  box-shadow: none;
+}
+
+.formControl:disabled {
+  background: rgba(0,0,0,.05);
+  color: var(--c4);
+}
+
+/* BUTTON */
+.primaryBtn {
+  background: var(--c6);
+  color: var(--c1);
+  border: none;
+  padding: 10px 28px;
+  transition: transform .2s ease, background .2s ease;
+}
+
+.primaryBtn:hover {
+  background: var(--c5);
+  transform: translateY(-2px);
+}
+
+/* ANIMATION */
+.fadeIn {
+  animation: fadeUp .4s ease both;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* LOADING */
+.loadingText {
+  text-align: center;
+  color: var(--c6);
+  margin-top: 80px;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .headerBody {
+    flex-direction: column;
+    text-align: center;
+  }
+}

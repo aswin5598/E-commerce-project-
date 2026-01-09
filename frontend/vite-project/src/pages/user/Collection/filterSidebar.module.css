@@ -1,0 +1,543 @@
+/* MOBILE TOGGLE BUTTON */
+.filterToggle {
+    background: linear-gradient(135deg, var(--c4), var(--c5));
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.filterToggle:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.filterIcon,
+.toggleIcon {
+    font-size: 16px;
+}
+
+/* FILTER CARD */
+.filterCard {
+    background: linear-gradient(135deg, var(--c1) 0%, var(--c2) 100%);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+    backdrop-filter: blur(10px);
+    overflow: hidden;
+    position: relative;
+}
+
+.filterCard::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--c4), var(--c5));
+}
+
+.filterHeader {
+    padding: 24px 24px 20px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.headerIcon {
+    font-size: 24px;
+    color: var(--c4);
+    margin-bottom: 8px;
+}
+
+.filterTitle {
+    color: var(--c4);
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: -0.02em;
+}
+
+.filterBody {
+    padding: 24px;
+}
+
+/* FILTER SECTIONS */
+.filterSection {
+    margin-bottom: 24px;
+}
+
+.sectionHeader {
+    width: 100%;
+    background: none;
+    border: none;
+    padding: 16px 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: all 0.3s ease;
+    border-radius: 12px;
+}
+
+.sectionHeader:hover {
+    background: rgba(255, 255, 255, 0.05);
+    transform: translateX(4px);
+}
+
+.sectionTitle {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--c4);
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.sectionIcon {
+    font-size: 16px;
+    color: var(--c5);
+}
+
+.chevronIcon {
+    font-size: 14px;
+    color: var(--c5);
+    transition: transform 0.3s ease;
+}
+
+.sectionContent {
+    overflow: hidden;
+}
+
+.sectionBody {
+    padding: 16px 0 8px;
+}
+
+/* CHECKBOX GROUP */
+.checkboxGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.checkboxLabel {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.checkboxLabel:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.checkboxInput {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.checkboxMark {
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--c3);
+    border-radius: 4px;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.checkboxInput:checked + .checkboxMark {
+    background: linear-gradient(45deg, var(--c4), var(--c5));
+    border-color: var(--c4);
+}
+
+.checkboxInput:checked + .checkboxMark::after {
+    content: '✓';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.checkboxText {
+    color: var(--c6);
+    font-weight: 500;
+}
+
+/* PRICE INPUTS */
+.priceInputs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.priceInputGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.priceLabel {
+    color: var(--c5);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.priceInput {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    padding: 12px 16px;
+    color: var(--c6);
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.priceInput:focus {
+    outline: none;
+    border-color: var(--c4);
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.priceInput::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+/* SORT SELECT */
+.sortSelect {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    padding: 12px 16px;
+    color: var(--c6);
+    font-size: 14px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.sortSelect:focus {
+    outline: none;
+    border-color: var(--c4);
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.sortSelect option {
+    background: var(--c2);
+    color: var(--c6);
+}
+
+/* DYNAMIC ATTRIBUTES */
+.dynamicSection {
+    margin-top: 24px;
+}
+
+.sectionDivider {
+    border: none;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    margin: 24px 0;
+}
+
+.attributeGroup {
+    margin-bottom: 20px;
+}
+
+.attributeLabel {
+    display: block;
+    color: var(--c5);
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.attributeSelect {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    padding: 12px 16px;
+    color: var(--c6);
+    font-size: 14px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.attributeSelect:focus {
+    outline: none;
+    border-color: var(--c4);
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.attributeSelect option {
+    background: var(--c2);
+    color: var(--c6);
+}
+
+/* ACTION BUTTONS */
+.filterActions {
+    padding: 24px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    gap: 12px;
+}
+
+.btnApply,
+.btnClear {
+    flex: 1;
+    border: none;
+    border-radius: 12px;
+    padding: 14px 20px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    position: relative;
+    overflow: hidden;
+}
+
+.btnApply {
+    background: linear-gradient(135deg, var(--c4), var(--c5));
+    color: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btnApply:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.btnClear {
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--c6);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.btnClear:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+.btnIcon {
+    font-size: 14px;
+}
+
+/* MODAL DROPDOWN STYLES */
+.modalDropdown .modal-dialog {
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.modalHeader {
+    background: linear-gradient(135deg, var(--c1) 0%, var(--c2) 100%);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 1.5rem;
+    border-radius: 16px 16px 0 0;
+}
+
+.modalTitle {
+    color: var(--c4);
+    font-weight: 700;
+    font-size: 1.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0;
+}
+
+.modalIcon {
+    color: var(--c5);
+}
+
+.modalCloseBtn {
+    background: none;
+    border: none;
+    color: var(--c5);
+    font-size: 1.2rem;
+    padding: 0.5rem;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.modalCloseBtn:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--c4);
+}
+
+.modalBody {
+    background: var(--c1);
+    padding: 1.5rem;
+    max-height: 60vh;
+    overflow-y: auto;
+}
+
+.modalOptions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.modalOption {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 1.25rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    color: var(--c6);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 0.95rem;
+}
+
+.modalOption:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: var(--c4);
+    transform: translateX(4px);
+}
+
+.modalOption.selected {
+    background: linear-gradient(135deg, var(--c4), var(--c5));
+    border-color: var(--c4);
+    color: white;
+}
+
+.optionContent {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.optionIcon {
+    font-size: 1rem;
+    color: var(--c5);
+    min-width: 20px;
+}
+
+.modalOption.selected .optionIcon {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.optionText {
+    font-weight: 500;
+}
+
+.checkIcon {
+    color: white;
+    font-size: 1rem;
+}
+
+/* MODAL TRIGGER BUTTON */
+.modalTriggerBtn {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    padding: 12px 16px;
+    color: var(--c6);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 14px;
+}
+
+.modalTriggerBtn:hover {
+    background: rgba(255, 255, 255, 0.15);
+    border-color: var(--c4);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.btnContent {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.btnText {
+    font-weight: 500;
+    color: var(--c6);
+}
+
+.btnIcon {
+    font-size: 12px;
+    color: var(--c5);
+    transition: transform 0.3s ease;
+}
+
+.modalTriggerBtn:hover .btnIcon {
+    transform: translateY(2px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .filterHeader {
+        padding: 20px;
+    }
+
+    .filterTitle {
+        font-size: 1.3rem;
+    }
+
+    .filterBody {
+        padding: 20px;
+    }
+
+    .priceInputs {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .filterActions {
+        padding: 20px;
+        flex-direction: column;
+    }
+
+    .btnApply,
+    .btnClear {
+        width: 100%;
+    }
+}
+
+@media (max-width: 576px) {
+    .filterToggle {
+        padding: 10px 16px;
+        font-size: 13px;
+    }
+
+    .sectionTitle {
+        font-size: 0.9rem;
+    }
+
+    .checkboxText,
+    .priceLabel {
+        font-size: 0.85rem;
+    }
+}

@@ -1,0 +1,224 @@
+
+
+/* Container */
+.page {
+    font-family: "Urbanist", sans-serif;
+    padding-top: 40px;
+    min-height: 85vh;
+}
+.thumbnailOuter{
+    max-width: 400px;
+    overflow-x: auto;
+}
+/* Left Section */
+.thumbnailBox {
+    max-width: 110px;
+}
+
+.thumbnail {
+    width: 100%;
+    height: 120px;
+    /* IMPORTANT */
+    object-fit: contain;
+    background: var(--c0);
+    border: 1px solid var(--c2);
+    padding: 5px;
+    cursor: pointer;
+}
+
+
+.thumbnailActive {
+    border: 1px solid var(--c4) !important;
+}
+
+.mainImgWrapper {
+    width: 100%;
+    aspect-ratio: 1/1;
+   max-width: 500px;
+    /* FIXED HEIGHT = IMPORTANT */
+    overflow: hidden;
+    border: 1px solid var(--c5);
+    background: var(--c0);
+    /* clean white background */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mainImg {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    /* FULL PRODUCT VISIBLE */
+}
+
+/* Product Details Section */
+.brandName {
+    padding-top: 20px;
+    font-size: 20px;
+    color: var(--c3);
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+.limitedStock{
+    color: var(--c5);
+}
+/* Product Details Section */
+.productName {
+    font-size: 24px;
+    color: var(--c6);
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.productPrice {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--c5);
+    margin-top: 10px;
+}
+
+.productDescription {
+    max-width: 75%;
+    max-height: 103px;
+    overflow-y: auto;
+    margin-top: 18px;
+    font-size: 16px;
+    color: var(--c4);
+    line-height: 1.7;
+}
+
+/* ============================= */
+/*  ATTRIBUTE SECTION (THEMED)   */
+/* ============================= */
+
+.attributeSection{
+    overflow-y: auto;
+    max-height: 110px;
+}
+.attributeList {
+    padding-left: 22px;
+    list-style-type: disc;
+
+    /* same font as page */
+    font-family: "Urbanist", sans-serif;
+
+    /* text color similar to description */
+    color: var(--c6);
+}
+
+/* Each attribute item */
+.attributeList li {
+    margin-bottom: 8px;
+    padding: 3px 5px;
+    border-radius: 8px;
+    list-style-type: none;
+    /* Background + border theme */
+    background: var(--c1);
+    border-left: 4px solid var(--c6);
+
+    /* smooth hover */
+    transition: 0.25s ease-in-out;
+}
+
+/* Hover effect */
+.attributeList li:hover {
+    background: var(--c2);
+}
+
+/* Attribute key (label) */
+.attrKey {
+    font-weight: 700;
+    /* like product name weight */
+    color: var(--c5);
+    /* theme brown */
+    font-size: 15.5px;
+    letter-spacing: 0.3px;
+    text-transform: capitalize;
+}
+
+/* Attribute value */
+.attrValue {
+    color: var(--c4);
+    /* muted gray like description */
+    font-weight: 500;
+    font-size: 15px;
+}
+.btn{
+    margin-top:auto
+}
+/* Button group */
+.buttonGroup {
+    display: flex;
+    gap: 10px;
+    margin-top: auto;
+    margin-bottom: 20px;
+}
+
+/* Add to cart button */
+.addBtn,
+.cartBtn {
+    border: 1px solid var(--c6) !important;
+    color: var(--c1) !important;
+    background-color: var(--c6) !important;
+    width: 150px;
+    padding: 14px;
+    font-size: 17px;
+    border-radius: 0px !important;
+    font-weight: 600;
+}
+
+.addBtn:hover,.cartBtn:hover{
+    opacity: 0.8;
+}
+
+/* Wishlist button */
+.wishlistBtn {
+    border: 1px solid var(--c5) !important;
+    color: var(--c5) !important;
+    background-color: transparent !important;
+    width: 150px;
+    padding: 14px;
+    font-size: 17px;
+    border-radius: 0px !important;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.wishlistBtn:hover {
+    background-color: var(--c5) !important;
+    color: var(--c1) !important;
+}
+
+.wishlistBtn:disabled {
+    background-color: var(--c5) !important;
+    color: var(--c1) !important;
+    opacity: 0.7;
+}/* Highlights / Guarantee section */
+.highlights {
+    margin-top: 5px;
+    padding-top: 20px;
+    border-top: 1px solid var(--c2);
+}
+
+.highlightItem {
+    color: var(--c4);
+    font-size: 15px;
+    line-height: 1.2;
+
+}
+
+.highlightHeading {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--c6);
+    margin-bottom: 15px;
+    letter-spacing: 0.3px;
+
+    border-left: 4px solid var(--c5);
+    /* stylish accent */
+    padding-left: 10px;
+}
