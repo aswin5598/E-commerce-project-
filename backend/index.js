@@ -14,7 +14,7 @@ const cookieParser = require("cookie-parser");
 
 app.use(
   cors({
-    origin: "http://localhost:5173", // your frontend url
+    origin: process.env.FRONTEND_URL, // your frontend url
     credentials: true,
   })
 );
